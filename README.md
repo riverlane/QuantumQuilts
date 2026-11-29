@@ -3,7 +3,7 @@
 <p align="center">
   <img width="804" height="779" alt="Screenshot 2026-11-17 at 23 33 38" src="https://github.com/user-attachments/assets/ef17ae44-b056-468f-ac5d-3b143887b748" />
 </p>
-This repository hosts most of the code required to construct codes and circuits for quantum quilts, a method of performing logical Pauli-product measurements in general codes detailed in [this](todo) paper.
+This repository hosts most of the code required to construct codes and circuits for quantum quilts, a method of performing logical Pauli-product measurements in general codes detailed in [this](https://arxiv.org/abs/2611.26329) paper.
 
 The machinery for, and results of, the empirical distance studies and decoding experiments can be found [on Zenodo](https://zenodo.org/records/24353700). The some of the data in that repository follows data formats specified in `/construction`.
 
